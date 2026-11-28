@@ -41,7 +41,7 @@ See [RECOVERY.md](RECOVERY.md). The recovery foundation is intentionally split f
 
 1. Build feature-to-hook capability matrix.
 2. Implement commands/help with fake adapter.
-3. Add recovery policy and evidence validation (server-independent foundation).
+3. **Add recovery policy and evidence validation (server-independent foundation) — completed.** Recovery cases, evidence evaluation, recovery claims and completion receipts are implemented and covered by tests, together with encrypted Core snapshot capture, sink and reader. Live restore remains gated on isolated-server validation and is not claimed here.
 4. Add recovery only after respawn/location and inventory/tame/ship callbacks are verified.
 5. Add grid-aware teleport.
 6. Add tame features and ship recovery after ownership hooks are proven.
